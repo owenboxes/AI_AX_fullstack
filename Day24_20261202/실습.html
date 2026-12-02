@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>🏥 코딩병원</h1>
+    <p>우리 동네 가정의학 전문 병원 · <strong>온라인 예약 시 대기 없이 진료</strong></p>
+    <p>📢 공지 : <mark>12월 25일(금) 성탄절 휴진</mark>합니다</p>
+    <img width="800" height="300"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwvu2m1oIh8NJ1YwTkshB4jFGufLDVaYYEtq7gb6JEsw&s=10"
+        alt="한양대병원사진">
+    <hr>
+    <h1>🕒 진료 시간</h1>
+
+    <ul>
+        <li>평일 : 09:00 ~ 18:00 (점심시간 13:00 ~ 14:00)</li>
+        <li>토요일 : 09:00 ~ 13:00</li>
+        <li>일요일 공휴일 : <strong>휴진</strong></li>
+    </ul>
+    <hr>
+    <h1>👨‍⚕️ 의료진 소개</h1>
+    <h2>김코딩 원장</h2>
+    <img width="400" height="400"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShiuSQa_gdSmt20Lu3ZXVRTSTTuqnmI5s2V2ekakTysA&s=10"
+        alt="김코딩 원장님">
+    <p>내과 전문의 · 감기, 고혈압, 당뇨</p>
+    <h2>이파이 부원장</h2>
+    <img width="400" height="400"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMfwSTIj7M-P4nav4jq2YvBK3DqXeBktPXfPAV0JxBhQ&s=10"
+        alt="이파이 부원장님">
+    <p>소아과 · 전문의 예방접종, 영유아 검진</p>
+    <h2>박에이치 과장</h2>
+    <img width="400" height="400"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwXDTngTcTwRg9_g2q2cKqOkyq9b2iPLTOA9BVq1kVAA&s=10"
+        alt="박에이치 과장님">
+    <p>정형외과 전문의 · 허리, 무릎, 관절</p>
+    <hr>
+    <h1>📋 예약 방법</h1>
+    <ol>
+        <li>환자 정보를 입력한다</li>
+        <li>진료과와 날짜, 시간을 고른다</li>
+        <li>증상을 체크하고 자세히 적는다</li>
+        <li>동의 항목을 체크하고 예약하기를 누른다</li>
+        <li>문자로 예약 확정 안내를 받는다</li>
+    </ol>
+    <hr>
+    <h1>📝 온라인 예약</h1>
+    <p>* 표시는 필수 입력입니다</p>
+    <h2>1. 환자 정보</h2>
+    <p>이름 * <input type="text" placeholder="홍길동"></p>
+    <p>생년월일 * <input type="date"></p>
+    <p>성별 *</p>
+    <input type="radio" name="성별"> 남성
+    <input type="radio" name="성별"> 여성
+    <p>연락처 * <input type="tel" placeholder="010-0000-0000"></p>
+    <p>이메일 <input type="email" placeholder="example@mail.com"></p>
+    <h2>2. 진료 정보</h2>
+    <p>진료 구분 *</p>
+    <input type="radio" name="진료 구분"> 초진 (처음 방문)
+    <input type="radio" name="진료 구분"> 재진 (방문한 적 있음)
+    <p>진료과 *
+        <select>
+            <option>내과</option>
+            <option>소아과</option>
+            <option>정형외과</option>
+        </select>
+    </p>
+    <p>담당 의사 *
+        <select>
+            <option>김코딩 원장님</option>
+            <option>이파이 부원장님</option>
+            <option>박에이치 과장님</option>
+        </select>
+    </p>
+    <p>예약 날짜 * <input type="date" min="2026-12-01" max=min+90></p>
+    <p>예약 시간 * <input type="time"></p>
+
+    <h2>3. 증상</h2>
+    <p>해당하는 증상을 모두 고르세요</p>
+    <ol>
+        <li><label><input type="checkbox">발열</label></li>
+        <li><label><input type="checkbox">기침</label></li>
+        <li><label><input type="checkbox">두통</label></li>
+        <li><label><input type="checkbox">복통</label></li>
+        <li><label><input type="checkbox">관절 톡증</label></li>
+        <li><label><input type="checkbox">기타</label></li>
+    </ol>
+    <p>통증 정도</p>
+    <input type="range" min="0 (안 아픔)" max="10 (매우 아픔)">
+    <p>증상 시작일 <input type="date" max="2026-12-02"></p>
+    <p>상세 증상 *</p>
+    <textarea rows="5" minlength="10" maxlength="500" placeholder="언제부터, 어디가, 어떻게 아픈지 적어주세요. (10자 이상)"></textarea>
+    <p>복용 중인 약 <input type="text" placeholder="없으면 비워두세요"></p>
+    <p>이전 진료 기록 첨부 <input type="file"></p>
+
+    <h2>4. 알림 및 동의</h2>
+    <p>예약 알림 받을 방법</p>
+    <ol>
+        <li><label><input type="checkbox">문자</label></li>
+        <li><label><input type="checkbox">이메일</label></li>
+    </ol>
+    <label><input type="checkbox">[필수] 개인정보 수집 및 이용에 동의합니다</label>
+    <br>
+    <label><input type="checkbox">[선택] 건강검진 이벤트 안내를 받겠습니다</label>
+    <br>
+    <input type="button" value="예약하기">
+    <hr>
+    <h1>📍 오시는 길</h1>
+    <ul>
+        <li>주소 : 서울시 강남구 테헤란로 123 코딩빌딩 3층</li>
+        <li>전화 : <a href="02-1234-5678">02-1234-5678</a></li>
+        <li>이메일 : <a href="help@codinghospital.com">help@codinghospital.com</a> </li>
+        <li><a
+                href="https://map.naver.com/p/search/%EB%B3%91%EC%9B%90/place/1848362787?c=15.00,0,0,0,dh&placePath=%3Fentry%253Dbmp%2526from%253DPLACE_AD%2526n_ad_group_type%253D10%2526n_query%253D%2525EB%2525B3%252591%2525EC%25259B%252590">네이버
+                지도에서 보기</a></li>
+    </ul>
+
+    <a href="http://127.0.0.1:5500/%EC%8B%A4%EC%8A%B5.html">⬆️맨 위로</a>
+
+    <p>ⓒ 2026 코딩병원</p>
+
+
+
+
+</body>
+
+</html>

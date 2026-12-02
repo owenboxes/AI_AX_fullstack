@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- 인코딩 설정 -->
+    <meta charset="UTF-8">
+    <!-- 반응형 설정 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>입력 태그 확인하기</h1>
+
+    <h2>드롭다운</h2>
+    <p>누르면 보기가 쭉 펼쳐지는 선택창(하나만)</p>
+    <select>
+        <option>아메리카노</option>
+        <option>카페라떼</option>
+    </select>
+
+    <hr>
+    <br>
+
+    <h2>여러 줄 입력</h2>
+    <p>input 태그는 한줄만 입력</p>
+
+    <textarea rows="5" minlength="10" maxlength="500"></textarea>
+
+    <hr>
+    <br>
+
+
+    <h2>라벨</h2>
+    <p>라벨로 감싸게 되면 인풋 태그 내의 글자를 눌러도 클릭으로 인식된다</p>
+    <label>
+        <input type="checkbox">약관동의
+    </label>
+
+    <hr>
+    <br>
+
+
+    <h3>저장을 하면 파일이 위에서 아래로 실행된다.</h3>
+
+    <hr>
+    <br>
+
+
+
+
+    <h2>file 파일올리기</h2>
+    <p>버튼을 클릭해서 업로드할 때 많이 사용함</p>
+    <input type="file">
+
+    <p>여러 사진, 파일들을 업로드</p>
+    <input type="file" multiple>
+
+    <h2>date 날짜</h2>
+    <p>달력이 나와서 날짜를 고를 수 있음</p>
+    <input type="date" min="1900-01-01" max="">
+
+    <p>오늘부터 30일 이내 예약</p>
+    <input type="date" min="2026-12-02" max="2027-01-01">
+
+    <p>30분 단위 10분 단위 (step) 초단위!</p>
+
+    <p>날짜와 시간을 동시에</p>
+    <input type="datetime-local">
+
+    <h2>슬라이더</h2>
+    <p>막대를 끌어서 대략적인 값을 고른다</p>
+    <input type="range" min="0" max="100" step="10" value="50">
+
+    <h2>카드번호, 인증번호</h2>
+    <input type="text" inputmode="" autocomplete="one-time-code">
+
+    <h2>숫자버튼</h2>
+    <p>숫자만 들어가고 버튼 위아래 누르면 숫자가 증감함</p>
+    <input type="number" min="1" max="10" step="5" value="1">
+
+    <h2>검색창</h2>
+    <p>생긴 건 text와 같지만 입력하면 'x' 지우기 버튼이 생긴다</p>
+    <input type="search" placeholder="검색어">
+
+
+</body>
+</html>
